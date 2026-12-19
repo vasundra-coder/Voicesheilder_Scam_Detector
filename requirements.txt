@@ -1,0 +1,8 @@
+streamlit
+librosa
+numpy
+scikit-learn
+joblib
+plotly
+faster-whisper
+soundfile
